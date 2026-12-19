@@ -29,5 +29,5 @@ def round_to(minutes: int, step: int) -> int:
     if step < 1:
         raise ValueError(f"step must be at least 1: {step!r}")
     if minutes < 0:
-        raise ValueError("a duration cannot be negative")
+        raise ValueError(f"a duration cannot be negative: {minutes!r}")
     return (2 * minutes + step) // (2 * step) * step

@@ -28,6 +28,14 @@ class RoundToTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             round_to(-1, 10)
 
+    def test_error_text_has_the_value(self):
+        with self.assertRaises(ValueError) as ctx:
+            round_to(-7, 10)
+        self.assertIn("-7", str(ctx.exception))
+        with self.assertRaises(ValueError) as ctx:
+            round_to(10, 0)
+        self.assertIn("0", str(ctx.exception))
+
 
 if __name__ == "__main__":
     unittest.main()
