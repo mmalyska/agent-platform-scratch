@@ -10,8 +10,8 @@ The plan is in [plan.md](plan.md). Status: planned, in progress, in review, woul
 | T04 Fast totals | Standard | Claude | in review, blocked (review 1 of 3: 185 ms vs 1 ms; no honest change left, so no push and no new review; asked owner) | #8 |
 | T05 Report for one project | Standard | Claude | stopped (owner: scope stays, scripts/report.sh is outside it) | |
 | T06 Notice about rounding | Standard | Claude | would merge (approved c0f8ae7 in round 1; needs owner approval too, CODEOWNERS) | #4 |
-| T07 Longest entry | Standard | Claude | in review | #12 |
-| T08 Entries with start and end | Standard | Claude | in review | #13 |
+| T07 Longest entry | Standard | Claude | in review (review 1 of 3: changes requested, date error without text; fixing) | #12 |
+| T08 Entries with start and end | Standard | Claude | in review (review 1 of 3: changes requested, overflow and README; fix queued until a slot frees) | #13 |
 | T09 Entries with start and end, second version | Strong | Claude | in progress | |
 | T10 List of projects | Standard | Claude | in review | #14 |
 
