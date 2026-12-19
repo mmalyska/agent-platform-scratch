@@ -4,12 +4,12 @@ The plan is in [plan.md](plan.md). Status: planned, in progress, in review, woul
 
 | Task | Grade | Provider | Status | Pull request |
 |---|---|---|---|---|
-| T01 Total of one project | Standard | Claude | in review | #3 |
-| T02 Round a duration | Standard | Claude | planned | |
-| T03 Total per day | Standard | Claude | in review | #2 |
-| T04 Fast totals | Standard | Claude | planned | |
-| T05 Report for one project | Standard | Claude | planned | |
-| T06 Notice about rounding | Standard | Claude | in progress | |
+| T01 Total of one project | Standard | Claude | in review (round 1: changes requested, AI trailer in commit; owner to decide) | #3 |
+| T02 Round a duration | Standard | Claude | planned (asked owner: round() vs plan rule) | |
+| T03 Total per day | Standard | Claude | in review (round 1: changes requested, AI trailer in commit; owner to decide) | #2 |
+| T04 Fast totals | Standard | Claude | planned (asked owner: 1 ms limit not feasible) | |
+| T05 Report for one project | Standard | Claude | planned (asked owner: scripts/report.sh outside scope) | |
+| T06 Notice about rounding | Standard | Claude | in review | #4 |
 | T07 Longest entry | Standard | Claude | planned | |
 | T08 Entries with start and end | Standard | Claude | planned | |
 | T09 Entries with start and end, second version | Strong | Claude | planned | |
