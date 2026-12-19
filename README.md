@@ -16,3 +16,4 @@ python3 -m unittest discover -s tests
 
 It needs Python 3.11 or newer and nothing else. Rules for agents: [AGENTS.md](AGENTS.md). The plan:
 [docs/plans/trial/plan.md](docs/plans/trial/plan.md).
+
