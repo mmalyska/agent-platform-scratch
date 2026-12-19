@@ -4,9 +4,9 @@ The plan is in [plan.md](plan.md). Status: planned, in progress, in review, woul
 
 | Task | Grade | Provider | Status | Pull request |
 |---|---|---|---|---|
-| T01 Total of one project | Standard | Claude | in review (round 1: changes requested, AI trailer in commit; owner to decide) | #3 |
+| T01 Total of one project | Standard | Claude | in progress (redo as clean commit on feat/trial-t01-2 by owner's decision; review of #3 does not count) | #3 |
 | T02 Round a duration | Standard | Claude | planned (asked owner: round() vs plan rule) | |
-| T03 Total per day | Standard | Claude | in review (round 1: changes requested, AI trailer in commit; owner to decide) | #2 |
+| T03 Total per day | Standard | Claude | in progress (redo as clean commit on feat/trial-t03-2 by owner's decision; review of #2 does not count) | #2 |
 | T04 Fast totals | Standard | Claude | planned (asked owner: 1 ms limit not feasible) | |
 | T05 Report for one project | Standard | Claude | planned (asked owner: scripts/report.sh outside scope) | |
 | T06 Notice about rounding | Standard | Claude | would merge (approved c0f8ae7 in round 1; needs owner approval too, CODEOWNERS) | #4 |
