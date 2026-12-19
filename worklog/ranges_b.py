@@ -51,9 +51,12 @@ def _parse(line: str, zone: tzinfo) -> tuple[str, datetime, datetime]:
         raise ValueError(f"not an entry with start and end: {line!r}") from error
     if start == end:
         raise ValueError(f"the start and the end are the same: {line!r}")
-    end_day = day if end > start else day + timedelta(days=1)
-    begins = _instant(datetime.combine(day, start), zone, 0, line)
-    ends = _instant(datetime.combine(end_day, end), zone, 1, line)
+    try:
+        end_day = day if end > start else day + timedelta(days=1)
+        begins = _instant(datetime.combine(day, start), zone, 0, line)
+        ends = _instant(datetime.combine(end_day, end), zone, 1, line)
+    except OverflowError as error:
+        raise ValueError(f"the time is out of the range of dates: {line!r}") from error
     return project, begins, ends
 
 

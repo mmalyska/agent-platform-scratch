@@ -119,6 +119,21 @@ class WrongInput(unittest.TestCase):
             with self.subTest(line=line), self.assertRaisesRegex(ValueError, line):
                 worked_minutes([line], WARSAW)
 
+    def test_end_after_the_last_day_raises(self):
+        line = "9999-12-31 23:00-01:00 garden"
+        with self.assertRaisesRegex(ValueError, line):
+            worked_minutes([line], WARSAW)
+
+    def test_start_before_the_first_instant_raises(self):
+        # Warsaw was ahead of UTC in year 1, so this start is before 0001-01-01 00:00 UTC.
+        line = "0001-01-01 00:00-01:00 garden"
+        with self.assertRaisesRegex(ValueError, line):
+            worked_minutes([line], WARSAW)
+
+    def test_ranges_at_the_ends_of_the_calendar(self):
+        lines = ["9999-12-31 22:00-23:00 a", "0001-01-01 02:00-03:00 b"]
+        self.assertEqual(worked_minutes(lines, WARSAW), {"a": 60, "b": 60})
+
     def test_unknown_zone_raises(self):
         with self.assertRaisesRegex(ValueError, "Nowhere/Town"):
             worked_minutes(["2026-12-01 08:00-09:00 a"], "Nowhere/Town")
