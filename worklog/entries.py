@@ -32,3 +32,8 @@ def parse_lines(lines: Iterable[str]) -> list[Entry]:
 def total(entries: Iterable[Entry]) -> int:
     """Return the minutes of all entries together."""
     return sum(entry.minutes for entry in entries)
+
+
+def by_project(entries: Iterable[Entry], project: str) -> list[Entry]:
+    """Return the entries of the project with exactly this name."""
+    return [entry for entry in entries if entry.project == project]
