@@ -32,3 +32,8 @@ def parse_lines(lines: Iterable[str]) -> list[Entry]:
 def total(entries: Iterable[Entry]) -> int:
     """Return the minutes of all entries together."""
     return sum(entry.minutes for entry in entries)
+
+
+def projects(entries: Iterable[Entry]) -> list[str]:
+    """Return the name of each project once, in alphabetical order."""
+    return sorted({entry.project for entry in entries}, key=lambda name: (name.casefold(), name))
