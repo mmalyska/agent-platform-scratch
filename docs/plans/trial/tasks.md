@@ -11,7 +11,7 @@ The plan is in [plan.md](plan.md). Status: planned, in progress, in review, woul
 | T05 Report for one project | Standard | Claude | stopped (owner: scope stays, scripts/report.sh is outside it) | |
 | T06 Notice about rounding | Standard | Claude | would merge (approved c0f8ae7 in round 1; needs owner approval too, CODEOWNERS) | #4 |
 | T07 Longest entry | Standard | Claude | in review (review 1 of 3: changes requested; fixed in 12f251e, awaiting review 2) | #12 |
-| T08 Entries with start and end | Standard | Claude | in review (review 1 of 3: changes requested, overflow and README; fixing) | #13 |
+| T08 Entries with start and end | Standard | Claude | in review (review 1 of 3: changes requested; fixed, awaiting review 2) | #13 |
 | T09 Entries with start and end, second version | Strong | Claude | in review | #15 |
 | T10 List of projects | Standard | Claude | would merge (approved 5df8f98, 1 round) | #14 |
 
