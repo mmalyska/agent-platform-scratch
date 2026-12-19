@@ -27,6 +27,12 @@ class RangesTest(unittest.TestCase):
                 w(line)
             self.assertIn(line, str(cm.exception))
 
+    def test_date_overflow(self):
+        for line in ["9999-12-31 23:00-01:00 a", "0001-01-01 00:00-01:00 a"]:
+            with self.subTest(line=line), self.assertRaises(ValueError) as cm:
+                w(line)
+            self.assertIn(line, str(cm.exception))
+
     def test_unknown_zone(self):
         with self.assertRaises(ValueError):
             worked_minutes(["2026-12-01 09:00-10:00 a"], "Nowhere/City")

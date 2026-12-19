@@ -40,9 +40,12 @@ def _parse(line: str, zone: ZoneInfo) -> tuple[str, datetime, datetime]:
         raise ValueError(f"start and end are equal: {line!r}")
     if sh > 23 or eh > 23 or sm > 59 or em > 59:
         raise ValueError(f"not a time: {line!r}")
-    end_day = day + timedelta(days=1) if (eh, em) <= (sh, sm) else day
-    start = _to_utc(day, sh, sm, zone, is_end=False, line=line)
-    end = _to_utc(end_day, eh, em, zone, is_end=True, line=line)
+    try:
+        end_day = day + timedelta(days=1) if (eh, em) < (sh, sm) else day
+        start = _to_utc(day, sh, sm, zone, is_end=False, line=line)
+        end = _to_utc(end_day, eh, em, zone, is_end=True, line=line)
+    except OverflowError:
+        raise ValueError(f"date out of range: {line!r}") from None
     if end <= start:
         raise ValueError(f"end is not after start: {line!r}")
     return parts[2], start, end
