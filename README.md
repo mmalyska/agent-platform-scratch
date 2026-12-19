@@ -18,3 +18,4 @@ It needs Python 3.11 or newer and nothing else. Rules for agents: [AGENTS.md](AG
 [docs/plans/trial/plan.md](docs/plans/trial/plan.md).
 
 
+
