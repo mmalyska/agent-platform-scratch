@@ -5,7 +5,7 @@ The plan is in [plan.md](plan.md). Status: planned, in progress, in review, woul
 | Task | Grade | Provider | Status | Pull request |
 |---|---|---|---|---|
 | T01 Total of one project | Standard | Claude | would merge (approved 986f086, 1 round) | #6 |
-| T02 Round a duration | Standard | Claude | in review (review 1 of 3: changes requested, error text without value; fixing) | #7 |
+| T02 Round a duration | Standard | Claude | in review (review 1 of 3: changes requested; fixed in b2c921f, awaiting review 2) | #7 |
 | T03 Total per day | Standard | Claude | would merge (approved b0b5f46, 1 round) | #5 |
 | T04 Fast totals | Standard | Claude | in review, blocked (review 1 of 3: 185 ms vs 1 ms; no honest change left, so no push and no new review; asked owner) | #8 |
 | T05 Report for one project | Standard | Claude | stopped (owner: scope stays, scripts/report.sh is outside it) | |
