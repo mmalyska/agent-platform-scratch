@@ -1,17 +1,21 @@
 """Durations as whole minutes, and as text such as "1h30m"."""
 
-import re
-
-_DURATION = re.compile(r"(?:(\d+)h)?(?:(\d+)m)?")
-
 
 def parse_duration(text: str) -> int:
     """Return the minutes of "1h30m", "2h" or "45m"."""
-    match = _DURATION.fullmatch(text)
-    if not text or match is None:
+    hours, sep, rest = text.partition("h")
+    if not sep:
+        hours, rest = "0", text
+    elif not hours.isdecimal():
         raise ValueError(f"not a duration: {text!r}")
-    hours, minutes = match.groups()
-    return int(hours or 0) * 60 + int(minutes or 0)
+    if rest:
+        minutes = rest[:-1]
+        if rest[-1] != "m" or not minutes.isdecimal():
+            raise ValueError(f"not a duration: {text!r}")
+        return int(hours) * 60 + int(minutes)
+    if not sep:
+        raise ValueError(f"not a duration: {text!r}")
+    return int(hours) * 60
 
 
 def format_duration(minutes: int) -> str:

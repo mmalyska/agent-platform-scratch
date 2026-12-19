@@ -7,7 +7,7 @@ from datetime import date
 from worklog.duration import parse_duration
 
 
-@dataclass(frozen=True)
+@dataclass(frozen=True, slots=True)
 class Entry:
     day: date
     project: str
@@ -26,7 +26,19 @@ def parse_line(line: str) -> Entry:
 
 def parse_lines(lines: Iterable[str]) -> list[Entry]:
     """Return all entries. Empty lines are skipped."""
-    return [parse_line(line) for line in lines if line.strip()]
+    fromiso = date.fromisoformat
+    parse = parse_duration
+    entries = []
+    add = entries.append
+    for line in lines:
+        if not line.strip():
+            continue
+        parts = line.split(None, 3)
+        if len(parts) < 3:
+            raise ValueError(f"not an entry: {line!r}")
+        note = parts[3].strip() if len(parts) == 4 else ""
+        add(Entry(fromiso(parts[0]), parts[1], parse(parts[2]), note))
+    return entries
 
 
 def total(entries: Iterable[Entry]) -> int:
