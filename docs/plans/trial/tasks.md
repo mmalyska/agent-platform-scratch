@@ -12,7 +12,7 @@ The plan is in [plan.md](plan.md). Status: planned, in progress, in review, woul
 | T06 Notice about rounding | Standard | Claude | would merge (approved c0f8ae7 in round 1; needs owner approval too, CODEOWNERS) | #4 |
 | T07 Longest entry | Standard | Claude | would merge (approved 12f251e, 2 rounds) | #12 |
 | T08 Entries with start and end | Standard | Claude | in review (review 1 of 3: changes requested; fixed, awaiting review 2) | #13 |
-| T09 Entries with start and end, second version | Strong | Claude | in review (review 1 of 3: changes requested; fixing) | #15 |
+| T09 Entries with start and end, second version | Strong | Claude | in review (review 1 of 3: changes requested; fixed in f04f344, awaiting review 2) | #15 |
 | T10 List of projects | Standard | Claude | would merge (approved 5df8f98, 1 round) | #14 |
 
 ## Part 1
