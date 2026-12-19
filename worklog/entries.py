@@ -32,3 +32,11 @@ def parse_lines(lines: Iterable[str]) -> list[Entry]:
 def total(entries: Iterable[Entry]) -> int:
     """Return the minutes of all entries together."""
     return sum(entry.minutes for entry in entries)
+
+
+def longest(entries: Iterable[Entry]) -> Entry:
+    """Return the longest entry. Of equally long ones, the first."""
+    entries = list(entries)
+    if not entries:
+        raise ValueError("no entries")
+    return max(entries, key=lambda entry: entry.minutes)

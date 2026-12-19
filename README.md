@@ -11,8 +11,12 @@ A small program for trying out how agents carry out a plan. Nothing depends on i
 
 ```sh
 python3 -m worklog total samples/december.txt
+python3 -m worklog longest samples/december.txt
 python3 -m unittest discover -s tests
 ```
+
+`longest` prints the date, project and duration of the longest entry (the first one, if several are equally long).
+A file without entries is an error (`ValueError`).
 
 It needs Python 3.11 or newer and nothing else. Rules for agents: [AGENTS.md](AGENTS.md). The plan:
 [docs/plans/trial/plan.md](docs/plans/trial/plan.md).
