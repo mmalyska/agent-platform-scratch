@@ -42,6 +42,11 @@ class LongestTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.run_cli("\n")
 
+    def test_cli_invalid_date_names_the_text(self):
+        with self.assertRaises(ValueError) as context:
+            self.run_cli("2026-02-30 garden 1h\n")
+        self.assertIn("2026-02-30", str(context.exception))
+
 
 if __name__ == "__main__":
     unittest.main()
