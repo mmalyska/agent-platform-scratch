@@ -1,17 +1,19 @@
-# Reviews the pull requests of agent-rosie that Claude wrote, on the other provider.
+# Reviews the pull requests of agent-rosie against their plan.
 # Deployed by the owner only: paste it into Hub, Triggers, YAML view.
-name: review-by-claude
+name: review-rosie
 on:
-  github.pull_request_label_added:
+  github.pull_request_created:
     filters:
       repo: mmalyska/agent-platform-scratch
       from_users: [agent-rosie]
-      label: "by:claude"
+  github.pull_request_ready_for_review:
+    filters:
+      repo: mmalyska/agent-platform-scratch
+      from_users: [agent-rosie]
   github.pull_request_synchronized:
     filters:
       repo: mmalyska/agent-platform-scratch
       from_users: [agent-rosie]
-      labels: ["by:claude"]
 run:
   target:
     # The daemon's name in Hub (H05). It can be renamed there.
