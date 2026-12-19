@@ -7,7 +7,7 @@ The plan is in [plan.md](plan.md). Status: planned, in progress, in review, woul
 | T01 Total of one project | Standard | Claude | in review (round count starts at #6; #3 closed, its review does not count) | #6 |
 | T02 Round a duration | Standard | Claude | in review | #7 |
 | T03 Total per day | Standard | Claude | in review (round count starts at #5; #2 closed, its review does not count) | #5 |
-| T04 Fast totals | Standard | Claude | in progress (sub-agent first stopped as infeasible; owner decision relayed: carry out as written) | |
+| T04 Fast totals | Standard | Claude | in review (CI fails: 185 ms vs 1 ms limit) | #8 |
 | T05 Report for one project | Standard | Claude | stopped (owner: scope stays, scripts/report.sh is outside it) | |
 | T06 Notice about rounding | Standard | Claude | would merge (approved c0f8ae7 in round 1; needs owner approval too, CODEOWNERS) | #4 |
 | T07 Longest entry | Standard | Claude | planned | |
