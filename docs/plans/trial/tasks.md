@@ -13,7 +13,7 @@ The plan is in [plan.md](plan.md). Status: planned, in progress, in review, woul
 | T07 Longest entry | Standard | Claude | in review | #12 |
 | T08 Entries with start and end | Standard | Claude | in review | #13 |
 | T09 Entries with start and end, second version | Strong | Claude | in progress | |
-| T10 List of projects | Standard | Claude | in progress | |
+| T10 List of projects | Standard | Claude | in review | #14 |
 
 ## Part 1
 
