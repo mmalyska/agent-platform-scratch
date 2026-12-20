@@ -22,3 +22,12 @@ def format_duration(minutes: int) -> str:
     if hours and rest:
         return f"{hours}h{rest}m"
     return f"{hours}h" if hours else f"{rest}m"
+
+
+def round_to(minutes: int, step: int) -> int:
+    """Return minutes rounded to the nearest step; a value halfway rounds up."""
+    if minutes < 0:
+        raise ValueError(f"minutes cannot be negative: {minutes!r}")
+    if step < 1:
+        raise ValueError(f"step must be at least 1: {step!r}")
+    return (2 * minutes + step) // (2 * step) * step
