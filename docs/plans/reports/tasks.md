@@ -7,7 +7,7 @@ The plan is in [plan.md](plan.md). Status: planned, in progress, in review, woul
 | T01 Total per day | Standard | Claude | would merge | #18 |
 | T02 Total of one project | Standard | Claude | would merge | #17 |
 | T03 Round a duration | Standard | Claude | would merge | #20 |
-| T04 List of projects | Standard | Claude | in review (round 2) | #19 |
+| T04 List of projects | Standard | Claude | would merge | #19 |
 
 ### T01 Total per day
 
