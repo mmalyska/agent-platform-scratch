@@ -11,6 +11,7 @@ A small program for trying out how agents carry out a plan. Nothing depends on i
 
 ```sh
 python3 -m worklog total samples/december.txt
+python3 -m worklog days samples/december.txt   # one line per day: date and total, oldest first
 python3 -m unittest discover -s tests
 ```
 

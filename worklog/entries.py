@@ -32,3 +32,11 @@ def parse_lines(lines: Iterable[str]) -> list[Entry]:
 def total(entries: Iterable[Entry]) -> int:
     """Return the minutes of all entries together."""
     return sum(entry.minutes for entry in entries)
+
+
+def totals_per_day(entries: Iterable[Entry]) -> dict[date, int]:
+    """Return the minutes of each day that has entries, oldest day first."""
+    days: dict[date, int] = {}
+    for entry in entries:
+        days[entry.day] = days.get(entry.day, 0) + entry.minutes
+    return dict(sorted(days.items()))
