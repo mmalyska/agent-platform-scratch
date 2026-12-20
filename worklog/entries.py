@@ -32,3 +32,11 @@ def parse_lines(lines: Iterable[str]) -> list[Entry]:
 def total(entries: Iterable[Entry]) -> int:
     """Return the minutes of all entries together."""
     return sum(entry.minutes for entry in entries)
+
+
+def totals_by_project(entries: Iterable[Entry]) -> dict[str, int]:
+    """Return the minutes of each project, sorted by project name."""
+    minutes: dict[str, int] = {}
+    for entry in entries:
+        minutes[entry.project] = minutes.get(entry.project, 0) + entry.minutes
+    return dict(sorted(minutes.items()))
