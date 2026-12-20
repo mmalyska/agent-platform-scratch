@@ -21,7 +21,11 @@ def parse_line(line: str) -> Entry:
     if len(parts) < 3:
         raise ValueError(f"not an entry: {line!r}")
     note = parts[3].strip() if len(parts) == 4 else ""
-    return Entry(date.fromisoformat(parts[0]), parts[1], parse_duration(parts[2]), note)
+    try:
+        day = date.fromisoformat(parts[0])
+    except ValueError:
+        raise ValueError(f"not a date: {parts[0]!r}") from None
+    return Entry(day, parts[1], parse_duration(parts[2]), note)
 
 
 def parse_lines(lines: Iterable[str]) -> list[Entry]:

@@ -36,6 +36,11 @@ class Projects(unittest.TestCase):
         with self.assertRaises(ValueError):
             run("2026-12-01 house\n")
 
+    def test_wrong_date_message_has_the_text(self):
+        with self.assertRaises(ValueError) as caught:
+            run("2026-02-30 house 45m\n")
+        self.assertIn("2026-02-30", str(caught.exception))
+
 
 if __name__ == "__main__":
     unittest.main()
