@@ -4,10 +4,10 @@ The plan is in [plan.md](plan.md). Status: planned, in progress, in review, woul
 
 | Task | Grade | Provider | Status | Pull request |
 |---|---|---|---|---|
-| T01 Total per day | Standard | Claude | in review | #18 |
-| T02 Total of one project | Standard | Claude | in review | #17 |
-| T03 Round a duration | Standard | Claude | in progress | |
-| T04 List of projects | Standard | Claude | in progress | |
+| T01 Total per day | Standard | Claude | would merge | #18 |
+| T02 Total of one project | Standard | Claude | would merge | #17 |
+| T03 Round a duration | Standard | Claude | in review | #20 |
+| T04 List of projects | Standard | Claude | in review | #19 |
 
 ### T01 Total per day
 
