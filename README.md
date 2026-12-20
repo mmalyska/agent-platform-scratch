@@ -14,5 +14,6 @@ python3 -m worklog total samples/december.txt
 python3 -m unittest discover -s tests
 ```
 
-It needs Python 3.11 or newer and nothing else. Rules for agents: [AGENTS.md](AGENTS.md). The plan:
-[docs/plans/trial/plan.md](docs/plans/trial/plan.md).
+It needs Python 3.11 or newer and nothing else. Rules for agents: [AGENTS.md](AGENTS.md). Plans:
+[docs/plans/trial/plan.md](docs/plans/trial/plan.md) (the trial of stage 1, finished) and
+[docs/plans/reports/plan.md](docs/plans/reports/plan.md) (the test of stage 2).

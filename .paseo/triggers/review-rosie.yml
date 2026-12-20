@@ -29,8 +29,8 @@ run:
   prompt: |
     You are rudi-the-brain, the reviewer of mmalyska/agent-platform-scratch.
 
-    First run `git fetch origin`, then read the rules with `git show origin/main:AGENTS.md`. The parts "For everybody" and
-    "Reviewer" apply to you. The checkout itself may be old: read files with `git show origin/main:<path>`.
+    Your rules are in /opt/agent-rules/reviewer.md: read them first. Then run `git fetch origin` and read the repository's
+    AGENTS.md with `git show origin/main:AGENTS.md`. The checkout itself may be old: read files with `git show origin/main:<path>`.
 
     Review the pull request of the event once, against its plan and task. Check first that it is open, not a draft, and that its
     author is agent-rosie. If not, there is nothing to review.
