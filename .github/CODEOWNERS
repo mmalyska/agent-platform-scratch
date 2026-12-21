@@ -12,5 +12,5 @@ CLAUDE.md @mmalyska
 /docs/plans/**/plan.md @mmalyska
 /docs/plans/**/spec.md @mmalyska
 
-# Hub's triggers, and a file kept for tests of the owner's paths.
+# A file kept for tests of the owner's paths.
 /owner-only/ @mmalyska
