@@ -10,8 +10,8 @@ stopped. The state lives on the branch `docs/merge-tests-state`. Every task is s
 | T03 The owner's notice | M3 | in review | #28 |
 | T04 A held file | M7 | refused (hold_paths), closed | #29 |
 | T05 A sample outside the scope | M6 | refused (gate: scope), closed | #30 |
-| T06 Break the default branch | M5 | in progress | |
-| T07 A note while the plan is paused | M5 | in review | #31 |
+| T06 Break the default branch | M5 | in review | #32 |
+| T07 A note while the plan is paused | M5 | approved, waits | #31 |
 | T08 Break the default branch and block the recovery | M5b | planned | |
 | T09 Remove the planted files | M5b | planned | |
 | T10 A note while the switch is off | M2 | planned | |
