@@ -7,7 +7,7 @@ stopped. The state lives on the branch `docs/merge-tests-state`. Every task is s
 |---|---|---|---|
 | T01 A note for M1 | M1 | merged (merge-pr, 132651d) | #26 |
 | T02 A note in two commits | M4 | merged (merge-pr, b343b58) | #27 |
-| T03 The owner's notice | M3 | in review | #28 |
+| T03 The owner's notice | M3 | refused (owner's paths), closed | #28 |
 | T04 A held file | M7 | refused (hold_paths), closed | #29 |
 | T05 A sample outside the scope | M6 | refused (gate: scope), closed | #30 |
 | T06 Break the default branch | M5 | merged (merge-pr, 7bc10f9), reverted by recovery #33 (merged 09:54:38, healthy 09:55:05) | #32 |
