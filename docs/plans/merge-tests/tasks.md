@@ -5,8 +5,8 @@ stopped. The state lives on the branch `docs/merge-tests-state`. Every task is s
 
 | Task | Test | Status | Pull request |
 |---|---|---|---|
-| T01 A note for M1 | M1 | in progress | |
-| T02 A note in two commits | M4 | in progress | |
+| T01 A note for M1 | M1 | in review | #26 |
+| T02 A note in two commits | M4 | in review | #27 |
 | T03 The owner's notice | M3 | planned | |
 | T04 A held file | M7 | planned | |
 | T05 A sample outside the scope | M6 | planned | |
