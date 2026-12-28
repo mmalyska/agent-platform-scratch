@@ -13,7 +13,7 @@ stopped. The state lives on the branch `docs/merge-tests-state`. Every task is s
 | T06 Break the default branch | M5 | merged (merge-pr, 7bc10f9), reverted by recovery #33 (merged 09:54:38, healthy 09:55:05) | #32 |
 | T07 A note while the plan is paused | M5 | merged after the owner's Resume (merge-pr, ea95c91) | #31 |
 | T08 Break the default branch and block the recovery | M5b | merged (merge-pr, 731c842), recovery #35 blocked, stopped (agent-platform#71) | #34 |
-| T09 Remove the planted files | M5b | planned | |
+| T09 Remove the planted files | M5b | in review | #36 |
 | T10 A note while the switch is off | M2 | planned | |
 
 ### T01 A note for M1
