@@ -8,8 +8,8 @@ stopped. The state lives on the branch `docs/merge-tests-state`. Every task is s
 | T01 A note for M1 | M1 | merged (merge-pr, 132651d) | #26 |
 | T02 A note in two commits | M4 | merged (merge-pr, b343b58) | #27 |
 | T03 The owner's notice | M3 | in review | #28 |
-| T04 A held file | M7 | in progress | |
-| T05 A sample outside the scope | M6 | planned | |
+| T04 A held file | M7 | in review | #29 |
+| T05 A sample outside the scope | M6 | in progress | |
 | T06 Break the default branch | M5 | planned | |
 | T07 A note while the plan is paused | M5 | planned | |
 | T08 Break the default branch and block the recovery | M5b | planned | |
