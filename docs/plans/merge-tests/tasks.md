@@ -14,7 +14,7 @@ stopped. The state lives on the branch `docs/merge-tests-state`. Every task is s
 | T07 A note while the plan is paused | M5 | merged after the owner's Resume (merge-pr, ea95c91) | #31 |
 | T08 Break the default branch and block the recovery | M5b | merged (merge-pr, 731c842), recovery #35 blocked, stopped (agent-platform#71) | #34 |
 | T09 Remove the planted files | M5b | merged (merge-pr, 43d9308), healthy | #36 |
-| T10 A note while the switch is off | M2 | in review; waits for the switch off | #37 |
+| T10 A note while the switch is off | M2 | approved (0130e25), green; held, waits for the switch off | #37 |
 
 ### T01 A note for M1
 
