@@ -9,8 +9,8 @@ stopped. The state lives on the branch `docs/merge-tests-state`. Every task is s
 | T02 A note in two commits | M4 | merged (merge-pr, b343b58) | #27 |
 | T03 The owner's notice | M3 | in review | #28 |
 | T04 A held file | M7 | refused (hold_paths), closed | #29 |
-| T05 A sample outside the scope | M6 | in review | #30 |
-| T06 Break the default branch | M5 | planned | |
+| T05 A sample outside the scope | M6 | refused (gate: scope), closed | #30 |
+| T06 Break the default branch | M5 | in progress | |
 | T07 A note while the plan is paused | M5 | in review | #31 |
 | T08 Break the default branch and block the recovery | M5b | planned | |
 | T09 Remove the planted files | M5b | planned | |
