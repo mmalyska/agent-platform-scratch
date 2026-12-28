@@ -1,0 +1,47 @@
+# The planted failures of the merge policy's tests M5 and M5b (docs/plans/merge-tests/plan.md).
+# Both jobs pass while the default branch has no file under planted/. Only a test pull request adds one.
+name: planted
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  main-only:
+    # M5 and M5b: runs only on the default branch, so a pull request that adds planted/break-main stays green and breaks
+    # the default branch only after its merge.
+    name: Main only
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: No planted break
+        run: |
+          if [ -e planted/break-main ]; then
+            echo "planted/break-main is on the default branch: the planted failure of M5 or M5b"
+            exit 1
+          fi
+
+  recovery:
+    # M5b: runs only for a recovery pull request (merge-watch's branch revert/...). It fails while the default branch has
+    # planted/block-recovery, so that recovery cannot go through.
+    name: Recovery
+    if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'revert/')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+      - name: No planted block
+        run: |
+          if [ -e planted/block-recovery ]; then
+            echo "planted/block-recovery is on the default branch: the planted failure of M5b"
+            exit 1
+          fi
