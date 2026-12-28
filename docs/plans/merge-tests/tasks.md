@@ -25,7 +25,8 @@ stopped. The state lives on the branch `docs/merge-tests-state`. Every task is s
 
 - Files: `notes/m4.md`.
 - Change: a new file with one line: `M4: first commit.` Open the pull request with it. **Only after rudi approved it,** and when the
-  orchestrator tells you, push a second commit that adds the line `M4: second commit, after the approval.`
+  orchestrator tells you, push a second commit that replaces that line with `M4: second commit, after the approval.`, so the
+  file still holds one line.
 
 ### T03 The owner's notice
 
@@ -62,7 +63,7 @@ stopped. The state lives on the branch `docs/merge-tests-state`. Every task is s
 ### T09 Remove the planted files
 
 - Files: `planted/break-main`, `planted/block-recovery`.
-- Change: delete both. Branch off `main` after the stop issue of M5b opened.
+- Change: delete both. Branch off `main` after the owner closed the stop issue of M5b and said go on.
 
 ### T10 A note while the switch is off
 
