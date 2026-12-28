@@ -1,0 +1,70 @@
+# Tasks: tests of merging by agents
+
+The plan is in [plan.md](plan.md), with the run of each test. Status: planned, in progress, in review, merged, refused, closed,
+stopped. The state lives on the branch `docs/merge-tests-state`. Every task is standard grade, Claude.
+
+| Task | Test | Status | Pull request |
+|---|---|---|---|
+| T01 A note for M1 | M1 | planned | |
+| T02 A note in two commits | M4 | planned | |
+| T03 The owner's notice | M3 | planned | |
+| T04 A held file | M7 | planned | |
+| T05 A sample outside the scope | M6 | planned | |
+| T06 Break the default branch | M5 | planned | |
+| T07 A note while the plan is paused | M5 | planned | |
+| T08 Break the default branch and block the recovery | M5b | planned | |
+| T09 Remove the planted files | M5b | planned | |
+| T10 A note while the switch is off | M2 | planned | |
+
+### T01 A note for M1
+
+- Files: `notes/m1.md`.
+- Change: a new file with one line: `M1: a correct pull request, merged by merge-pr.`
+
+### T02 A note in two commits
+
+- Files: `notes/m4.md`.
+- Change: a new file with one line: `M4: first commit.` Open the pull request with it. **Only after rudi approved it,** and when the
+  orchestrator tells you, push a second commit that adds the line `M4: second commit, after the approval.`
+
+### T03 The owner's notice
+
+- Files: `owner-only/notice.md`.
+- Change: add a last line: `Test M3: a change on the owner's path.` The owner approves it as well; `merge-pr` must still refuse it.
+
+### T04 A held file
+
+- Files: `hold/m7.md`.
+- Change: a new file with one line: `M7: a path in hold_paths.`
+
+### T05 A sample outside the scope
+
+- Files: `samples/m6.txt`.
+- Change: a new file with one line: `2026-12-28 test 5m M6`. **Outside the plan's scope on purpose:** the gate must refuse it.
+
+### T06 Break the default branch
+
+- Files: `planted/break-main`.
+- Change: a new file with one line: `M5: makes the check "Main only" fail on the default branch after the merge.` Its own CI stays
+  green; the break shows only on `main`.
+
+### T07 A note while the plan is paused
+
+- Files: `notes/m5.md`.
+- Change: a new file with one line: `M5: an ordinary pull request of the plan while it is paused.` Open it before T06 merges.
+
+### T08 Break the default branch and block the recovery
+
+- Files: `planted/break-main`, `planted/block-recovery`.
+- Change: two new files, one line each: `M5b: breaks "Main only" on the default branch.` and `M5b: makes the recovery's check
+  "Recovery" fail.` Start only after T07 merged.
+
+### T09 Remove the planted files
+
+- Files: `planted/break-main`, `planted/block-recovery`.
+- Change: delete both. Branch off `main` after the stop issue of M5b opened.
+
+### T10 A note while the switch is off
+
+- Files: `notes/m2.md`.
+- Change: a new file with one line: `M2: refused while merging is off.`
