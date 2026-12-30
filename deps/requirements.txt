@@ -2,7 +2,7 @@
 # (agent-platform docs/plans/merge-policy/stage-5/, T07). Nothing installs these; worklog uses only the standard library.
 # Patch updates (a clean Renovate merge): requests, urllib3, click. A minor update: idna. A major update: packaging.
 requests==2.34.2
-urllib3==2.8.0
+urllib3==2.8.1
 click==8.5.1
 idna==3.22
 packaging==25.0
