@@ -1,0 +1,4 @@
+# Planted for the stage 5 tests of the merge policy (agent-platform docs/plans/merge-policy/stage-5/, T07), test N7 (an approved Renovate PR while the repository's Renovate merges are paused).
+# Renovate opens its pull request only when its box in the Dependency Dashboard is ticked (.github/renovate.json5).
+# Nothing installs it.
+pluggy==1.6.0
