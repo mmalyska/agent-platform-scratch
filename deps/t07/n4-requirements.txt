@@ -2,3 +2,4 @@
 # Renovate opens its pull request only when its box in the Dependency Dashboard is ticked (.github/renovate.json5).
 # Nothing installs it.
 toml==0.10.2
+# N4: a fix by agent-rosie on Renovate's branch (G1 must fail: this commit is not Renovate's).
