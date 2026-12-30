@@ -2,4 +2,4 @@
 # Old pinned versions on purpose, for the tests of the merge policy (agent-platform docs/plans/merge-policy/stage-5/, T07).
 # Nothing reads this file. Talos is on the Renovate policy's denylist: its pull request is left to the owner.
 # renovate: datasource=github-releases depName=siderolabs/talos
-talos: v1.10.0
+talos: v1.15.0
