@@ -19,4 +19,7 @@ This file adds only what is special to this repository. Where the two differ, th
   `merge-pr --dry-run` merges nothing; who runs it in the tests is in `docs/plans/merge-tests/plan.md`.
 - **Planted failures:** `.github/workflows/planted.yaml` fails only when a pull request of the plan `docs/plans/merge-tests/` adds
   a file under `planted/` (tests M5 and M5b of the merge policy). Without those files it never fails.
+- **Renovate** runs here as `bendo-bot` (`.github/workflows/scheduled-renovate.yaml`, `.github/renovate.json5`), for the tests
+  of stage 5 of the merge policy. `deps/` holds old pinned versions on purpose; nothing installs or reads them. Do not update them
+  by hand, and do not push to Renovate's branches unless a test of T07 asks for it.
 - This repository is public: no secrets, no private host names.

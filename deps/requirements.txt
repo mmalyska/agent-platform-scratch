@@ -1,0 +1,8 @@
+# Old pinned versions on purpose: Renovate opens pull requests for them, for the tests of the merge policy
+# (agent-platform docs/plans/merge-policy/stage-5/, T07). Nothing installs these; worklog uses only the standard library.
+# Patch updates (a clean Renovate merge): requests, urllib3, click. A minor update: idna. A major update: packaging.
+requests==2.34.0
+urllib3==2.8.0
+click==8.5.0
+idna==3.20
+packaging==25.0

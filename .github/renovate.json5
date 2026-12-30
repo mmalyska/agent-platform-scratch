@@ -1,0 +1,8 @@
+{
+  $schema: 'https://docs.renovatebot.com/renovate-schema.json',
+  // The owner's shared config, as in the other repositories. No automerge: merges go through merge-pr only.
+  extends: [
+    'github>mmalyska/renovate-config',
+  ],
+  gitAuthor: 'bendo-bot <126472327+bendo-bot[bot]@users.noreply.github.com>',
+}

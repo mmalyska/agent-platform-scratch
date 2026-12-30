@@ -1,0 +1,36 @@
+---
+# Renovate as bendo-bot, for the tests of the merge policy (agent-platform docs/plans/merge-policy/stage-5/, T07).
+# The same reusable workflow as the owner's other repositories. Needs the bendo-bot App installed on this repository and the
+# secrets BOT_APP_CLIENT_ID and BOT_APP_PRIVATE_KEY.
+name: "Renovate"
+
+on:
+  workflow_dispatch:
+    inputs:
+      dryRun:
+        description: "Dry-Run"
+        default: "false"
+        required: false
+      logLevel:
+        description: "Log-Level"
+        default: "debug"
+        required: false
+  schedule:
+    - cron: "0 * * * *"
+  push:
+    branches: ["main"]
+    paths:
+      - ".github/renovate.json5"
+      - ".github/workflows/scheduled-renovate.yaml"
+
+jobs:
+  renovate:
+    name: Renovate
+    uses: mmalyska/github-workflows/.github/workflows/run-renovate.yaml@main
+    with:
+      configurationFile: ".github/renovate.json5"
+      dryRun: ${{ inputs.dryRun || 'false' }}
+      renovateLogLevel: ${{ inputs.logLevel || 'debug' }}
+    secrets:
+      client_id: ${{ secrets.BOT_APP_CLIENT_ID }}
+      app_private_key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
