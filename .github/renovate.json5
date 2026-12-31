@@ -5,12 +5,4 @@
     'github>mmalyska/renovate-config',
   ],
   gitAuthor: 'bendo-bot <126472327+bendo-bot[bot]@users.noreply.github.com>',
-  packageRules: [
-    {
-      // The planted updates of the stage 5 tests (agent-platform docs/plans/merge-policy/stage-5/, T07): a pull request only
-      // once its box in the Dependency Dashboard is ticked, so that each test starts when it should. Removed after T07.
-      matchFileNames: ['deps/t07/**', '.github/workflows/t07-planted.yaml'],
-      dependencyDashboardApproval: true,
-    },
-  ],
 }
