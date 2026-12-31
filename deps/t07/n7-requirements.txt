@@ -2,3 +2,4 @@
 # Renovate opens its pull request only when its box in the Dependency Dashboard is ticked (.github/renovate.json5).
 # Nothing installs it.
 mdurl==0.1.1
+# N7b: a line that is not part of the revert of #55 (a recovery PR that is not an exact revert).
