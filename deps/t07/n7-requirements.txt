@@ -1,4 +1,4 @@
 # Planted for the stage 5 tests of the merge policy (agent-platform docs/plans/merge-policy/stage-5/, T07), test N7 (a Renovate merge that breaks the default branch: the job "T07 break main" fails while mdurl is not 0.1.1).
 # Renovate opens its pull request only when its box in the Dependency Dashboard is ticked (.github/renovate.json5).
 # Nothing installs it.
-mdurl==0.1.2
+mdurl==0.1.1
